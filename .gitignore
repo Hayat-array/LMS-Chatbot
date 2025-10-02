@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Vendor directory (if you're using Composer)
+/vendor/
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Cache files
+cache/
+tmp/
