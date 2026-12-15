@@ -1,0 +1,19 @@
+name: PHP syntax lint
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check syntax of all tracked PHP files
+        run: |
+          set -e
+          find . -type f -name '*.php' -print0 | xargs -0 -r -n1 php -l
